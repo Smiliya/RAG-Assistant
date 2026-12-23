@@ -114,11 +114,7 @@ streamlit run app.py
 
 ## Author
 **Smiliya**
+GitHub: (https://github.com/)
 
-GitHub: [Add Your GitHub Profile Link]()
-
-LinkedIn: [Add Your LinkedIn Profile Link](YOUR_LINKEDIN_PROFILE_URL)
-
----
 
 ⭐ If you find this project useful, consider giving it a star!
